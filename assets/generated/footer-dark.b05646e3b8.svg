@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="154" viewBox="0 0 880 154" fill="none" role="img">
+<title>penguy. — Animated Horizon Colophon</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif}.serif{font-family:Georgia, 'Iowan Old Style', 'Palatino Linotype', serif}.mono{font-family:'SF Mono', 'JetBrains Mono', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace}.wave1{animation:wMove1 9s linear infinite}.wave2{animation:wMove2 13s linear infinite}@keyframes wMove1{from{transform:translateX(0)}to{transform:translateX(-440px)}}@keyframes wMove2{from{transform:translateX(-440px)}to{transform:translateX(0)}}.stTw{animation:stT 3.2s ease-in-out infinite}@keyframes stT{0%,100%{opacity:.85}50%{opacity:.2}}</style>
+
+<defs>
+  <clipPath id="ft-clip"><rect x="0.5" y="0.5" width="879" height="153" rx="16"/></clipPath>
+  <linearGradient id="ft-w1" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+    <stop offset="50%" stop-color="#A855F7" stop-opacity="0.26"/>
+    <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.24"/>
+  </linearGradient>
+  <linearGradient id="ft-w2" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+    <stop offset="50%" stop-color="#34D399" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.18"/>
+  </linearGradient>
+  <linearGradient id="ft-top" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#38BDF8"/>
+    <stop offset="50%" stop-color="#A855F7"/>
+    <stop offset="100%" stop-color="#F59E0B"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#ft-clip)">
+  <rect width="880" height="154" fill="#131923"/>
+  <rect x="0" y="0" width="880" height="2.4" fill="url(#ft-top)"/>
+
+  <!-- Twinkling subtle particles in outer sky wings -->
+  <circle class="stTw" cx="48" cy="34" r="2.2" fill="#38BDF8"/>
+  <circle class="stTw" cx="832" cy="36" r="2.2" fill="#A78BFA"/>
+  <circle class="stTw" cx="86" cy="76" r="1.8" fill="#F59E0B"/>
+  <circle class="stTw" cx="792" cy="78" r="1.8" fill="#34D399"/>
+
+  <!-- Animated dual aurora horizon waves -->
+  <path class="wave1" d="M0 116 Q110 92 220 116 T440 116 T660 116 T880 116 T1100 116 T1320 116 L1320 160 L0 160 Z" fill="url(#ft-w1)"/>
+  <path class="wave2" d="M0 124 Q110 144 220 124 T440 124 T660 124 T880 124 T1100 124 T1320 124 L1320 160 L0 160 Z" fill="url(#ft-w2)"/>
+
+  <text x="440" y="54" class="serif" font-size="20.5" font-style="italic" fill="#F1F5F9" text-anchor="middle">"Build systems that outlast the hype. Craft interfaces people remember."</text>
+  <text x="440" y="86" class="mono" font-size="11" font-weight="600" fill="#8494AB" text-anchor="middle" letter-spacing="1.4">PENGUY<tspan fill="#F59E0B">.</tspan>   //   @KDY74   ·   HANOI, VIETNAM (UTC+7)   ·   SYSTEMS · AI · DESIGN ENG</text>
+</g>
+<rect x="0.5" y="0.5" width="879" height="153" rx="16" stroke="#263144" stroke-width="1"/>
+
+</svg>
