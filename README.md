@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/hero-dark.a3525b5944.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/hero-light.7286eb3aba.svg" />
-    <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/hero-light.7286eb3aba.svg" width="100%" alt="penguy. — Principal Systems, AI & Product Engineer" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/hero-dark.87096e33b8.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/hero-light.b81f2f0710.svg" />
+    <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/hero-light.b81f2f0710.svg" width="100%" alt="penguy. — Full-Stack, AI & Systems Engineer" />
   </picture>
 </p>
 
@@ -17,110 +17,108 @@
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-1-dark.958e8d881a.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-1-light.f62a397c22.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-1-light.f62a397c22.svg" width="100%" alt="Tech Stack & Ecosystem" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-1-dark.790a6bcd8b.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-1-light.baa7e9fc5f.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-1-light.baa7e9fc5f.svg" width="100%" alt="Tech Stack & Ecosystem" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/techstack-dark.9a324ea885.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/techstack-light.4d5a014d94.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/techstack-light.4d5a014d94.svg" width="100%" alt="Tech Stack: TypeScript, Rust, Go, Python, JavaScript, Swift, Dart, C++, React, Next.js, Tailwind CSS, Vite, Three.js, WebAssembly, Tauri, Flutter, Node.js, NestJS, FastAPI, GraphQL, PyTorch, PostgreSQL, Redis, MongoDB, Docker, Kubernetes, Terraform, Cloudflare, Nginx, Linux, Git, Figma" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/techstack-light.4d5a014d94.svg" width="100%" alt="Tech Stack — 32 Official Brand Logos" />
 </picture>
 
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!-- FEATURED PROJECTS                                                       -->
+<!-- WHAT I BUILD — 6 CORE ENGINEERING DOMAINS                               -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-2-dark.574155cd5c.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-2-light.2d9e75483f.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-2-light.2d9e75483f.svg" width="100%" alt="Featured Projects" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-2-dark.4f0d434075.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-2-light.d4fa8a5b05.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-2-light.d4fa8a5b05.svg" width="100%" alt="What I Build" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/projects-dark.29cc54a5e0.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/projects-light.29ed1f10f1.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/projects-light.29ed1f10f1.svg" width="100%" alt="Featured Projects: Aether OS, VortexDB, Kinetix Studio, Sentinel Mesh, Pulse, Prism Eval" />
-</picture>
-
-<details>
-<summary><b>Explore Full Architectural Dossiers — 6 Flagship System Deep Dives</b></summary>
-
-<br/>
-
-- **Aether OS** — Multi-tenant AI-native enterprise workspace uniting multi-branch approval state machines, DAG agent orchestration, hybrid `pgvector` + BM25 search, and cryptographic audit logs (`Next.js · NestJS · Rust · PostgreSQL · MCP`).
-- **VortexDB** — Offline-first state-based delta CRDT replication engine written in Rust and compiled to WebAssembly for zero-latency local reads and `< 15ms` p99 edge fan-out (`Rust · WASM · SQLite · PostgreSQL · WebSockets`).
-- **Kinetix Studio** — Native desktop motion & UI prototyping IDE built on Tauri v2 and a custom 120fps WebGPU (`WGSL`) renderer exporting clean AST code straight to React, SwiftUI & Flutter (`Tauri v2 · Rust · WebGPU · TypeScript`).
-- **Sentinel Mesh** — Programmable zero-trust edge policy gateway enforcing sub-millisecond Zanzibar ReBAC graph authorization, OIDC/Passkey SSO, and OpenTelemetry trace propagation (`Go · eBPF · OIDC · OpenTelemetry · Kubernetes`).
-- **Pulse** — Tactile iOS & Android athletic coaching app featuring spring-physics gesture choreography, haptic rest timers, HealthKit / Health Connect sync, and on-device CoreML fatigue modeling (`Flutter · SwiftUI · CoreML · SQLite`).
-- **Prism Eval** — Deterministic LLM evaluation and regression suite gating prompt quality, latency ceilings, and token budgets on every pull request with ClickHouse longitudinal analytics (`Python · FastAPI · ClickHouse · GitHub Actions`).
-
-</details>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!-- SYSTEM ARCHITECTURE                                                     -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-3-dark.2131f38631.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-3-light.fdd3d978e2.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-3-light.fdd3d978e2.svg" width="100%" alt="System Architecture" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/architecture-dark.14e2ad4755.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/architecture-light.87f7f50a33.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/architecture-light.87f7f50a33.svg" width="100%" alt="Animated End-to-End System Architecture Topology" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/domains-dark.c5d79b2e5c.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/domains-light.6dc43de904.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/domains-light.6dc43de904.svg" width="100%" alt="Six Core Engineering Domains: AI & Agent Systems, Full-Stack Web Apps, Backend & Distributed, Desktop & Mobile, Security & Enterprise, Cloud & DevOps" />
 </picture>
 
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!-- ENGINEERING NOTES & ARTICLES                                            -->
+<!-- SYSTEM ARCHITECTURE BLUEPRINT                                           -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-4-dark.3b7228739b.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-4-light.511b40ffe6.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-4-light.511b40ffe6.svg" width="100%" alt="Engineering Notes & Articles" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-3-dark.840b19a865.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-3-light.cb9c4019ac.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-3-light.cb9c4019ac.svg" width="100%" alt="System Architecture" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/articles-dark.5e63f8305f.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/articles-light.d875205741.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/articles-light.d875205741.svg" width="100%" alt="Recent Engineering Articles & Build Logs" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/architecture-dark.b9dc24e538.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/architecture-light.36e76869e0.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/architecture-light.36e76869e0.svg" width="100%" alt="Animated Full-Stack AI Reference Architecture" />
 </picture>
 
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!-- GITHUB ACTIVITY, STREAK RING, HEATMAP & TELEMETRY                       -->
+<!-- ENGINEERING PLAYBOOK                                                    -->
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-5-dark.f5b236c182.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-5-light.a240deba3f.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-5-light.a240deba3f.svg" width="100%" alt="GitHub Activity & Telemetry" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-4-dark.4f3bad515b.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-4-light.49e47fe468.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-4-light.49e47fe468.svg" width="100%" alt="Engineering Playbook" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/stats-dark.93128144a5.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/stats-light.83905e0335.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/stats-light.83905e0335.svg" width="100%" alt="GitHub Contributions Summary, Flame Streak Ring, Heatmap, Top Languages & Coding Velocity" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/playbook-dark.c3fab9bb16.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/playbook-light.8698ca5a9b.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/playbook-light.8698ca5a9b.svg" width="100%" alt="Engineering Playbook: Architecture, AI Workflows, UI & Motion, Security, Delivery" />
 </picture>
 
 <br/>
 
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- CAPABILITY RADAR & DELIVERY LOOP                                        -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/snake-dark.127649e3ae.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/snake-light.b3d3f191a1.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/snake-light.b3d3f191a1.svg" width="100%" alt="Animated Kinetic Contribution Snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-5-dark.df025c87e7.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-5-light.b8505359c8.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-5-light.b8505359c8.svg" width="100%" alt="Capability Radar & Delivery Loop" />
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/radar-dark.047c1d948d.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/radar-light.808d68b143.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/radar-light.808d68b143.svg" width="100%" alt="Animated Full-Stack Capability Radar & End-to-End Delivery Loop" />
+</picture>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- LIVE GITHUB CONTRIBUTION SNAKE (REAL DATA FROM OUTPUT BRANCH)           -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-6-dark.f096e76a97.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-6-light.b07af5452b.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/section-6-light.b07af5452b.svg" width="100%" alt="GitHub Activity Pulse" />
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/kdy74/kdy74/output/github-contribution-grid-snake.svg" width="100%" alt="Live GitHub Contribution Snake" />
+  </picture>
+</p>
 
 <br/>
 
@@ -129,7 +127,7 @@
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/footer-dark.b05646e3b8.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/footer-light.1074b6be96.svg" />
-  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/footer-light.1074b6be96.svg" width="100%" alt="penguy. — Build systems that outlast the hype. Craft interfaces people remember." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/footer-dark.e51e01bd4f.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/footer-light.4b9924bcf8.svg" />
+  <img src="https://raw.githubusercontent.com/kdy74/kdy74/main/assets/generated/footer-light.4b9924bcf8.svg" width="100%" alt="penguy. — Build systems that last. Craft interfaces people enjoy using." />
 </picture>
