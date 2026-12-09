@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="342" viewBox="0 0 880 342" fill="none" role="img">
+<title>System Architecture Topology</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif}.serif{font-family:Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif}.mono{font-family:'SF Mono', 'JetBrains Mono', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace}.sig-a{stroke-dasharray:10 56;animation:flowA 2.6s linear infinite}.sig-b{stroke-dasharray:8 64;animation:flowB 3.2s linear infinite}@keyframes flowA{from{stroke-dashoffset:66}to{stroke-dashoffset:0}}@keyframes flowB{from{stroke-dashoffset:72}to{stroke-dashoffset:0}}</style>
+<defs>
+  <clipPath id="arch-clip"><rect x="0.5" y="0.5" width="879" height="341" rx="16"/></clipPath>
+  <pattern id="arch-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#1C2433" stroke-width="0.8"/>
+  </pattern>
+</defs>
+<g clip-path="url(#arch-clip)">
+  <rect width="880" height="342" fill="#11161F"/>
+  <rect width="880" height="342" fill="url(#arch-grid)" opacity="0.55"/>
+  <rect x="0" y="0" width="880" height="44" fill="#161D29" opacity="0.72"/>
+  <line x1="0" y1="44.5" x2="880" y2="44.5" stroke="#242E3F" stroke-width="1"/>
+  <text x="26" y="26.5" class="mono" font-size="10.5" font-weight="700" fill="#B6C2D2" letter-spacing="1.4">SYSTEM TOPOLOGY // FULL-STACK AI PRODUCTION REFERENCE</text>
+  <text x="854" y="26.5" class="mono" font-size="10" fill="#7A889E" text-anchor="end">END-TO-END TRACED · ZERO TRUST</text>
+
+<line x1="226.0" y1="106.0" x2="226.0" y2="246.0" stroke="#334157" stroke-width="1.2"/>
+<line x1="212" y1="106.0" x2="240" y2="106.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-a" x1="212" y1="106.0" x2="240" y2="106.0" stroke="#79C0FF" stroke-width="2" stroke-linecap="round"/>
+<path d="M235 102.8 L239 106.0 L235 109.2" stroke="#79C0FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="226.0" cy="106.0" r="2.1" fill="#334157"/>
+<line x1="212" y1="176.0" x2="240" y2="176.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-b" x1="212" y1="176.0" x2="240" y2="176.0" stroke="#E5A952" stroke-width="2" stroke-linecap="round"/>
+<path d="M235 172.8 L239 176.0 L235 179.2" stroke="#E5A952" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="226.0" cy="176.0" r="2.1" fill="#334157"/>
+<line x1="212" y1="246.0" x2="240" y2="246.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-a" x1="212" y1="246.0" x2="240" y2="246.0" stroke="#E5A952" stroke-width="2" stroke-linecap="round"/>
+<path d="M235 242.8 L239 246.0 L235 249.2" stroke="#E5A952" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="226.0" cy="246.0" r="2.1" fill="#334157"/>
+<line x1="440.0" y1="106.0" x2="440.0" y2="246.0" stroke="#334157" stroke-width="1.2"/>
+<line x1="426" y1="106.0" x2="454" y2="106.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-b" x1="426" y1="106.0" x2="454" y2="106.0" stroke="#79C0FF" stroke-width="2" stroke-linecap="round"/>
+<path d="M449 102.8 L453 106.0 L449 109.2" stroke="#79C0FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440.0" cy="106.0" r="2.1" fill="#334157"/>
+<line x1="426" y1="176.0" x2="454" y2="176.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-a" x1="426" y1="176.0" x2="454" y2="176.0" stroke="#E5A952" stroke-width="2" stroke-linecap="round"/>
+<path d="M449 172.8 L453 176.0 L449 179.2" stroke="#E5A952" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440.0" cy="176.0" r="2.1" fill="#334157"/>
+<line x1="426" y1="246.0" x2="454" y2="246.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-b" x1="426" y1="246.0" x2="454" y2="246.0" stroke="#E5A952" stroke-width="2" stroke-linecap="round"/>
+<path d="M449 242.8 L453 246.0 L449 249.2" stroke="#E5A952" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440.0" cy="246.0" r="2.1" fill="#334157"/>
+<line x1="654.0" y1="106.0" x2="654.0" y2="246.0" stroke="#334157" stroke-width="1.2"/>
+<line x1="640" y1="106.0" x2="668" y2="106.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-a" x1="640" y1="106.0" x2="668" y2="106.0" stroke="#79C0FF" stroke-width="2" stroke-linecap="round"/>
+<path d="M663 102.8 L667 106.0 L663 109.2" stroke="#79C0FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="654.0" cy="106.0" r="2.1" fill="#334157"/>
+<line x1="640" y1="176.0" x2="668" y2="176.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-b" x1="640" y1="176.0" x2="668" y2="176.0" stroke="#E5A952" stroke-width="2" stroke-linecap="round"/>
+<path d="M663 172.8 L667 176.0 L663 179.2" stroke="#E5A952" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="654.0" cy="176.0" r="2.1" fill="#334157"/>
+<line x1="640" y1="246.0" x2="668" y2="246.0" stroke="#334157" stroke-width="1.2"/>
+<line class="sig-a" x1="640" y1="246.0" x2="668" y2="246.0" stroke="#E5A952" stroke-width="2" stroke-linecap="round"/>
+<path d="M663 242.8 L667 246.0 L663 249.2" stroke="#E5A952" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="654.0" cy="246.0" r="2.1" fill="#334157"/>
+<text x="28" y="66" class="mono" font-size="10" font-weight="700" fill="#79C0FF" letter-spacing="1.2">01 // SURFACES</text>
+<rect x="26.5" y="78.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="41" cy="98" r="3" fill="#79C0FF"/><text x="51" y="102" font-size="12.8" font-weight="700" fill="#F1F5F9">Web Interfaces</text><text x="40" y="121" class="mono" font-size="9.6" fill="#7A889E">Next.js · Edge SSR · Motion</text>
+<rect x="26.5" y="148.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="41" cy="168" r="3" fill="#79C0FF"/><text x="51" y="172" font-size="12.8" font-weight="700" fill="#F1F5F9">Native Desktop</text><text x="40" y="191" class="mono" font-size="9.6" fill="#7A889E">Tauri v2 · Rust · WebGPU</text>
+<rect x="26.5" y="218.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="41" cy="238" r="3" fill="#79C0FF"/><text x="51" y="242" font-size="12.8" font-weight="700" fill="#F1F5F9">Mobile Clients</text><text x="40" y="261" class="mono" font-size="9.6" fill="#7A889E">SwiftUI · Flutter · Offline</text>
+<text x="242" y="66" class="mono" font-size="10" font-weight="700" fill="#E5A952" letter-spacing="1.2">02 // EDGE &amp; TRUST</text>
+<rect x="240.5" y="78.5" width="185" height="55" rx="10" fill="#161D29" stroke="#594324" stroke-width="1"/><circle cx="255" cy="98" r="3" fill="#E5A952"/><text x="265" y="102" font-size="12.8" font-weight="700" fill="#F1F5F9">Identity &amp; Policy</text><text x="254" y="121" class="mono" font-size="9.6" fill="#7A889E">OIDC · Passkeys · ReBAC</text>
+<rect x="240.5" y="148.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="255" cy="168" r="3" fill="#E5A952"/><text x="265" y="172" font-size="12.8" font-weight="700" fill="#F1F5F9">Sync &amp; Gateway</text><text x="254" y="191" class="mono" font-size="9.6" fill="#7A889E">Rate Limit · WS · CRDT</text>
+<rect x="240.5" y="218.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="255" cy="238" r="3" fill="#E5A952"/><text x="265" y="242" font-size="12.8" font-weight="700" fill="#F1F5F9">Audit &amp; Guardrails</text><text x="254" y="261" class="mono" font-size="9.6" fill="#7A889E">Immutable Ledger · DLP</text>
+<text x="456" y="66" class="mono" font-size="10" font-weight="700" fill="#E5A952" letter-spacing="1.2">03 // CORE &amp; AI</text>
+<rect x="454.5" y="78.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="469" cy="98" r="3" fill="#E5A952"/><text x="479" y="102" font-size="12.8" font-weight="700" fill="#F1F5F9">Domain Services</text><text x="468" y="121" class="mono" font-size="9.6" fill="#7A889E">Rust · Go · NestJS Cores</text>
+<rect x="454.5" y="148.5" width="185" height="55" rx="10" fill="#161D29" stroke="#594324" stroke-width="1"/><circle cx="469" cy="168" r="3" fill="#E5A952"/><text x="479" y="172" font-size="12.8" font-weight="700" fill="#F1F5F9">Agent Runtime</text><text x="468" y="191" class="mono" font-size="9.6" fill="#7A889E">DAG · MCP · Tool Sandbox</text>
+<rect x="454.5" y="218.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="469" cy="238" r="3" fill="#E5A952"/><text x="479" y="242" font-size="12.8" font-weight="700" fill="#F1F5F9">Retrieval &amp; Evals</text><text x="468" y="261" class="mono" font-size="9.6" fill="#7A889E">Hybrid RAG · CI Grading</text>
+<text x="670" y="66" class="mono" font-size="10" font-weight="700" fill="#79C0FF" letter-spacing="1.2">04 // DATA &amp; OPS</text>
+<rect x="668.5" y="78.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="683" cy="98" r="3" fill="#79C0FF"/><text x="693" y="102" font-size="12.8" font-weight="700" fill="#F1F5F9">Relational &amp; Vec</text><text x="682" y="121" class="mono" font-size="9.6" fill="#7A889E">PostgreSQL · pgvector</text>
+<rect x="668.5" y="148.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="683" cy="168" r="3" fill="#79C0FF"/><text x="693" y="172" font-size="12.8" font-weight="700" fill="#F1F5F9">Streams &amp; Cache</text><text x="682" y="191" class="mono" font-size="9.6" fill="#7A889E">Redis · Kafka · ClickHouse</text>
+<rect x="668.5" y="218.5" width="185" height="55" rx="10" fill="#161D29" stroke="#334157" stroke-width="1"/><circle cx="683" cy="238" r="3" fill="#79C0FF"/><text x="693" y="242" font-size="12.8" font-weight="700" fill="#F1F5F9">Observability</text><text x="682" y="261" class="mono" font-size="9.6" fill="#7A889E">OpenTelemetry · Traces</text>
+<line x1="25" y1="304" x2="855" y2="304" stroke="#242E3F" stroke-width="1"/><line x1="26" y1="324" x2="46" y2="324" stroke="#79C0FF" stroke-width="2" stroke-linecap="round"/><text x="54" y="327.5" class="mono" font-size="9.8" fill="#7A889E">SYNC / REALTIME PATH</text><line x1="226" y1="324" x2="246" y2="324" stroke="#E5A952" stroke-width="2" stroke-linecap="round"/><text x="254" y="327.5" class="mono" font-size="9.8" fill="#7A889E">AGENTIC / ASYNC EVENT BUS</text><circle cx="478" cy="324" r="3" fill="#3FB950"/><text x="488" y="327.5" class="mono" font-size="9.8" fill="#7A889E">OTEL DISTRIBUTED TRACING</text><text x="854" y="327.5" class="mono" font-size="9.8" fill="#475569" text-anchor="end">LATENCY BUDGET &lt; 20MS EDGE</text></g><rect x="0.5" y="0.5" width="879" height="341" rx="16" stroke="#242E3F" stroke-width="1"/><path d="M9 13h8M13 9v8" stroke="#475569" stroke-width="1" stroke-linecap="square" opacity="0.65"/><path d="M863 13h8M867 9v8" stroke="#475569" stroke-width="1" stroke-linecap="square" opacity="0.65"/><path d="M9 329h8M13 325v8" stroke="#475569" stroke-width="1" stroke-linecap="square" opacity="0.65"/><path d="M863 329h8M867 325v8" stroke="#475569" stroke-width="1" stroke-linecap="square" opacity="0.65"/>
+</svg>
